@@ -1,32 +1,81 @@
-## Casey Shrader
+# Casey Shrader
 
-Cyber Operations B.S. candidate at UMGC (December 2026), based in the Baltimore–Washington
-corridor and heading toward a SOC or security analyst role. Studying for Security+.
+**Cyber Operations Graduate | Security Operations | Python Automation**
 
-I came to security from eight years of operations management — building a dealership parts
-department from nothing, directing a transitional living program under HIPAA. I spent those years
-watching process problems from the operator's seat, then went and learned to fix them. That's a
-different starting point than a straight-line CS degree, and I think it's a useful one.
+I graduated summa cum laude from the University of Maryland Global Campus
+with a B.S. in Cyber Operations, a 4.0 GPA, and an Undergraduate Certificate
+in Artificial Intelligence Foundations.
 
-**What I'm building**
+I came to cybersecurity after eight years in operations and customer
+service. I've built a dealership parts department from the ground up,
+managed sensitive information, and developed software to solve problems
+I encountered in my own work.
 
-- **[security-automation-pipeline](https://github.com/lemonlymandotcom/security-automation-pipeline)** —
-  an eight-stage security pipeline (~4,000 lines of Python) that collects logs from four operating
-  systems, normalizes three formats into one schema, ships them to Splunk, runs rule-based and
-  ML-driven detection, and orchestrates Nmap, Nessus and OWASP ZAP against Terraform-provisioned
-  targets. My Cyber Operations capstone. The README includes an honest account of what I'd do
-  differently and a security review of the code itself.
+What interests me most about cybersecurity is the investigative side.
+I enjoy tracing unexpected behavior back to its source, understanding
+what the evidence actually supports, and building tools that make the
+next investigation easier.
 
-- **[BassAtlas](https://bassatlas.com)** — an event guide for Miami Music Week covering 250+ events
-  and 1,000+ artists. Built and operated solo: Eleventy, Supabase, Vercel. I audited my own site
-  and found a stored XSS chain in it — permissive row-level security policies plus unescaped
-  database output plus a CSP that allowed inline script. Any one of those is survivable; together
-  they're an exploit. Writing that up taught me more than the build did.
+I'm currently pursuing opportunities in security operations,
+security analysis, and security automation.
 
-- **[quantix-streamlit](https://github.com/lemonlymandotcom/quantix-streamlit)** — parts demand
-  forecasting from dealership DMS exports, built to solve a problem in my own job.
+## Featured Projects
 
-**Working with** Python · Splunk · Terraform · Docker · Linux · AWS · SQL
+### [Security Automation Pipeline](https://github.com/lemonlymandotcom/security-automation-pipeline)
 
-📍 Columbia, MD · open to relocation
-🔗 [linkedin.com/in/casey-shrader](https://www.linkedin.com/in/casey-shrader/)
+An eight-stage Python security automation pipeline developed at UMGC
+that collects and normalizes logs from multiple systems, integrates
+with Splunk, and combines rule-based detection with machine learning.
+
+One documented lab run processed 7,923 events.
+
+**Technologies:** Python, Splunk, Docker, Terraform, scikit-learn
+
+### [Quantix](https://github.com/lemonlymandotcom/quantix-streamlit)
+
+A parts demand forecasting application I developed to address a
+problem I encountered as an automotive parts manager. It analyzes
+historical sales data to help identify future purchasing needs,
+including demand for parts that aren't currently stocked.
+
+**Technologies:** Python, Streamlit, pandas, scikit-learn
+
+### [BassAtlas](https://bassatlas.com)
+
+An independently developed electronic music event guide and schedule
+builder. Built to help festival attendees discover events, organize
+personal schedules, and export them to their calendars.
+
+**Technologies:** JavaScript, Eleventy, Supabase, Vercel
+
+## Technical Skills
+
+| Area | Tools & Technologies |
+|---|---|
+| Security Operations | Splunk, SPL, Windows Event Logs, Linux Logs, Wireshark |
+| Programming | Python, Java, C, JavaScript, SQL |
+| Infrastructure | Linux, Docker, Terraform, AWS |
+| Security Analysis | Ghidra, Burp Suite, OpenSSL |
+| Data & Machine Learning | pandas, NumPy, scikit-learn, Streamlit |
+| Development | Git, GitHub, VS Code, Jupyter |
+
+## Education
+
+**University of Maryland Global Campus** — December 2026
+
+- B.S. in Cyber Operations
+- Undergraduate Certificate in Artificial Intelligence Foundations
+- Summa Cum Laude
+- GPA: 4.00 / 4.00
+
+## Currently Exploring
+
+- Detection engineering and security automation
+- Malware analysis and reverse engineering
+- Machine learning applications in cybersecurity
+
+## Connect
+
+Baltimore–Washington, DC | Open to relocation
+
+[LinkedIn](https://www.linkedin.com/in/casey-shrader/) · [BassAtlas](https://bassatlas.com)
